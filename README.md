@@ -1,15 +1,15 @@
-# 🤖 PoseBench-AI
+#  PoseBench-AI
 
-## 📘 Description du projet
+##  Description du projet
 
-### 🧩 Problématique
+###  Problématique
 La **détection de pose humaine** est une tâche essentielle en vision par ordinateur : elle permet d’extraire les **positions des articulations du corps** à partir d’images ou de séquences vidéo.  
 Cependant, plusieurs modèles coexistent — chacun avec ses avantages (vitesse, précision, légèreté, stabilité).  
 Ce projet vise à **évaluer expérimentalement** les principaux modèles open-source afin d’identifier le **meilleur compromis performance/latence** selon les besoins (temps réel, embarqué, analyse vidéo…).
 
 ---
 
-### 🎯 Objectif
+###  Objectif
 Comparer différents modèles de détection de pose sur **image fixe** et **séquence vidéo**, en mesurant :
 
 - Temps d’inférence moyen (latence en ms)  
@@ -21,7 +21,7 @@ Comparer différents modèles de détection de pose sur **image fixe** et **séq
 
 ---
 
-### 🧪 Modèles testés
+###  Modèles testés
 | Framework / Modèle | Type | Particularité principale |
 |--------------------|------|--------------------------|
 | MoveNet Lightning (TensorFlow Hub) | Single Pose | Très rapide (≈ 32 FPS) |
@@ -42,7 +42,7 @@ Comparer différents modèles de détection de pose sur **image fixe** et **séq
 
 ---
 
-### 📊 Résumé des résultats
+###  Résumé des résultats
 - **MoveNet Lightning** → meilleur ratio vitesse / précision  
 - **BlazePose** → plus riche en landmarks (33 points 3D)  
 - **YOLOv8-Pose** → très compact mais plus lent  
@@ -50,8 +50,9 @@ Comparer différents modèles de détection de pose sur **image fixe** et **séq
 
 ---
 
-### 💬 Conclusion
+###  Conclusion
 > - MoveNet Lightning est le plus adapté pour les applications **temps réel** (caméra, VR, web interactif).  
 > - BlazePose reste excellent pour des analyses **multimodales** (corps + visage + mains).  
 > - YOLOv8-Pose est intéressant pour des cas **légers embarqués**.  
 > - Les modèles lourds comme DeepLab et OpenPose sont réservés à des traitements **offline**.
+
